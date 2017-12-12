@@ -1,1 +1,4 @@
-#
+1. Github'is Student Pack'i kaudu saab soetada tasuta domeeni Namecheap'ist ja pilveteenused arendajatele DigitalOcean'ist piiratud ajaks.
+2. Kui DigitalOcean'is on hosting juba loodud, siis CMS'i (sisuhaldussüteemi) saab paigutada mitmel viisil. Esimene variant on ["ühekliikiga"](https://www.digitalocean.com/community/tutorials/how-to-use-the-wordpress-one-click-install-on-digitalocean) paigutus - https://www.digitalocean.com/community/tutorials/how-to-use-the-wordpress-one-click-install-on-digitalocean, teine variant on LAMP'i installimine - https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7. Mina valisin "ühekliikiga" meetod.
+3. Järgmisena, veebilehe turvalisuseks saab paigutada SSL sertifikaate. Link: https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-debian-8
+4. 
