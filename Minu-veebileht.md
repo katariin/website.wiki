@@ -15,11 +15,11 @@
 ![](http://www.tlu.ee/~katariin/pildid/5.png)
 
 ## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
-![](http://www.tlu.ee/~katariin/pildid/6.png)
-
-## Saidile on lisatud Google Analytics või alternatiiv.
 
 ![](http://www.tlu.ee/~katariin/pildid/7.png)
+
+## Saidile on lisatud Google Analytics või alternatiiv.
+![](http://www.tlu.ee/~katariin/pildid/6.png)
 
 ## Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).
 
