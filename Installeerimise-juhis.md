@@ -8,15 +8,15 @@
 8. Spämmi kommentaarides vältimiseks kasutasin [Akismet](https://wordpress.org/plugins/akismet/)Anti-Spam'i.
 9. Lehe faviconi loomiseks kasutasin [All in one Favicon](https://wordpress.org/plugins/all-in-one-favicon/). Favicon'i genereerimiseks kasutasin [seda](https://wordpress.org/plugins/favicon-by-realfavicongenerator/)
 10. Ma tegin uue lehe, mis kannab nimetusi "Contact". Siit ma tegin Form'id et kasutaja saaks mulle saata kiri, mis kohe tuleb mu mailile. Selleks ma kasutasin [Contact Form 7 ](https://wordpress.org/plugins/contact-form-7/). Samuti ma hoaian kliendilt kirjad andmebaasis [Contact Form CFDB7](https://wordpress.org/plugins/contact-form-cfdb7/)
+11. Leidsin toredat plugin'it All-in-One WP Migration mis ekspordib WordPressi veebisaiti, sealhulgas andmebaasi, meediumifaili, jne. Eksportida saab mitmel moel, nt on olemas valikud nagu dropbox või onedrive.
+12. Selleks, et luua enda oma Post Type, ma kasutasin pluginat [Custom Post Type UI](https://wordpress.org/plugins/custom-post-type-ui/)
+13. Selleks et saaks postitused kommenteerida kasutasin [DISQUS](https://wordpress.org/plugins/disqus-comment-system/)süsteemi.
+14. Kuna ma tegin e-poe selleks mina kasutasin Easy Digital Downloads ([EDD](https://wordpress.org/plugins/easy-digital-downloads/))
+15. Sotsiaalvõrgustikuks ma valisin Twitter'it. [Easy Twitter Feed Widget](https://wordpress.org/plugins/easy-twitter-feed-widget/) - võimaldab kuvada Twitter'i postituste voog.
+16. Selleks, et teised inimesed saaksid mind jälgida erinevates sotsiaalvõrgustikus, ma paigutasin oma veebilehel [Simple Follow Me Social Buttons Widget](https://wordpress.org/plugins/simple-follow-me-social-buttons-widget/)
+17. Kiri saatmiseks administraatorile, paigutasin reCAPTCHA't mis pluginas Contact Form 7 juba oli pakkutud. Oli vaja ainult kätte saada võtmed siit ([link](https://www.google.com/recaptcha/intro/index.html)) ja pärast teha ühendus(integration)
+18. Selleks et minu lehe saaks leida ka Bing otsingu kaudu, ma pidin registreerida oma veebilehe Bing otsingumootoris ja kinnitada seda installides [Verify Bing Webmaster Tools](https://wordpress.org/plugins/verify-bing-webmaster-tools/) pluginat.
 
-
-11. Selleks, et luua enda oma Post Type, ma kasutasin pluginat [Custom Post Type UI](https://wordpress.org/plugins/custom-post-type-ui/)
-12. Selleks et saaks postitused kommenteerida kasutasin [DISQUS](https://wordpress.org/plugins/disqus-comment-system/)süsteemi.
-13. Kuna ma tegin e-poe selleks mina kasutasin Easy Digital Downloads ([EDD](https://wordpress.org/plugins/easy-digital-downloads/))
-14. Sotsiaalvõrgustikuks ma valisin Twitter'it. [Easy Twitter Feed Widget](https://wordpress.org/plugins/easy-twitter-feed-widget/) - võimaldab kuvada Twitter'i postituste voog.
-15. Selleks, et teised inimesed saaksid mind jälgida erinevates sotsiaalvõrgustikus, ma paigutasin oma veebilehel [Simple Follow Me Social Buttons Widget](https://wordpress.org/plugins/simple-follow-me-social-buttons-widget/)
-16. Kiri saatmiseks administraatorile, paigutasin reCAPTCHA't mis pluginas Contact Form 7 juba oli pakkutud. Oli vaja ainult kätte saada võtmed siit ([link](https://www.google.com/recaptcha/intro/index.html)) ja pärast teha ühendus(integration)
-17. Selleks et minu 
 
 
 
