@@ -12,13 +12,13 @@
 ![](http://www.tlu.ee/~katariin/pildid/3.png)![](http://www.tlu.ee/~katariin/pildid/4.png)
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt eraldi lisatud DISQUS vms, mitte sisseehitatud moodul.
-![](http://www.tlu.ee/~katariin/pildid/7.png)
-
-## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
 ![](http://www.tlu.ee/~katariin/pildid/5.png)
 
-## Saidile on lisatud Google Analytics või alternatiiv.
+## Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
 ![](http://www.tlu.ee/~katariin/pildid/6.png)
+
+## Saidile on lisatud Google Analytics või alternatiiv.
+![](http://www.tlu.ee/~katariin/pildid/7.png)
 
 ## Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).
 
