@@ -22,7 +22,7 @@
 
 ![](http://www.tlu.ee/~katariin/pildid/8.png)
 ![](http://www.tlu.ee/~katariin/pildid/19.png)
-![](http://www.tlu.ee/~katariin/pildid/7.png)
+![](http://www.tlu.ee/~katariin/pildid/21.png)
 ![](http://www.tlu.ee/~katariin/pildid/20.png)
 
 Hotjar’i teenus kuupäev on juba möödunud
