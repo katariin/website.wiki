@@ -18,11 +18,11 @@
 ![](http://www.tlu.ee/~katariin/pildid/6.png)
 
 ## Saidile on lisatud Google Analytics või alternatiiv.
-![](http://www.tlu.ee/~katariin/pildid/7.png)
+![](http://www.tlu.ee/~katariin/pildid/8.png)
 
 ## Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).
 
-![](http://www.tlu.ee/~katariin/pildid/8.png)
+![](http://www.tlu.ee/~katariin/pildid/7.png)
 
 ## Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi. Näiteks leht Toidumenüü. Lehele navigeerides on seal alamenüü küljel Päevapakkumised, Joogikaart, Desserdid jne). Nendel lehtedel liikudes küljemenüü säilib. 
 
