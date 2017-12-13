@@ -37,7 +37,7 @@ Hotjar’i teenus kuupäev on juba möödunud
 
 
 ## Saidil on erilahendusena ilus ja huvitav Not Found 404 leht (mõtteid).
-![](http://www.tlu.ee/~katariin/pildid/11.png)
+![](http://www.tlu.ee/~katariin/pildid/25.png)
 
 ## Saidil on töötav otsing. 
 
