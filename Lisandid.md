@@ -11,3 +11,8 @@ Pilveteenused(OneDrive, Dropbox, Google Drive jne) on tasu eest ja maksab $99. T
 ## galerii töötab näpu pühkimisega
 Kasutasin pluginat "NextCellent Gallery"
 https://katariin.me/downloads/
+
+
+## AB-testimine
+Testimiseks võtsin nuppud.
+![](http://www.tlu.ee/~katariin/pildid/30.png)
