@@ -14,6 +14,6 @@ https://katariin.me/downloads/
 
 
 ## AB-testimine
-Testimiseks võtsin nuppud.
+Testimiseks võtsin nuppud. Võttes https://katariin.me/shop/, ma tahan uurida, mis nuppu peale vajutati kõige rohkem võrreldes minu teise lehega
 
 ![](http://www.tlu.ee/~katariin/pildid/31.png)
