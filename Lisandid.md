@@ -16,4 +16,4 @@ https://katariin.me/downloads/
 ## AB-testimine
 Testimiseks võtsin nuppud.
 
-![](http://www.tlu.ee/~katariin/pildid/30.png)
+![](http://www.tlu.ee/~katariin/pildid/31.png)
